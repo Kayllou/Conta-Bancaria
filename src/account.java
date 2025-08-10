@@ -19,7 +19,7 @@ public class account {
                 
                 1 - Consultar saldo
                 2 - Transferir valor
-                3 - Receber valor 
+                3 - Receber valor
                 4 - Sair
                 """;
         Scanner reading = new Scanner(System.in);
@@ -31,7 +31,7 @@ public class account {
             if (options == 1) {
                 System.out.println("Olá " + name + ", seu saldo é " + balance);
             } else if (options == 2) {
-                System.out.println("** Digite o valor da transferência **");
+                System.out.println("**Digite o valor da transferência**");
                 double transfer = reading.nextInt();
                 if (transfer > balance) {
                     System.out.println("A transferência falhou, não há saldo");
